@@ -2,8 +2,7 @@ name: Patterns Artifact
 
 on:
   push:
-    paths:
-      - "data/patterns/**" # Trigger only on changes to files in the patterns folder
+    branches: ["tmp-ci-run"]
 
 permissions:
   contents: read
