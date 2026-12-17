@@ -2,7 +2,7 @@ name: Plumber
 
 on:
   push:
-    branches: ["main"]
+    branches: ["main", "tmp-ci-run-plumber-1217"]
   pull_request:
     branches: ["main"]
 
